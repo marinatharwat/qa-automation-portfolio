@@ -1,0 +1,23 @@
+{
+  "name": "qa-automation-portfolio",
+  "version": "1.0.0",
+  "description": "QA automation portfolio: Playwright E2E (web + mobile), API tests and a Postman collection, run in GitHub Actions.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --project=desktop-chrome --project=mobile-android --project=mobile-iphone",
+    "test:api": "playwright test --project=api",
+    "test:postman": "newman run postman/restful-booker.postman_collection.json",
+    "test:headed": "playwright test --project=desktop-chrome --headed --workers=1",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "newman": "^6.2.3"
+  }
+}
